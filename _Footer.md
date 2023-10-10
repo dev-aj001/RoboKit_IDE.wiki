@@ -1,4 +1,4 @@
-Links interesantes.
+FlatLaf documentation:
 
 FlatLaf Client propieties:
 [https://www.formdev.com/flatlaf/client-properties/](https://www.formdev.com/flatlaf/client-properties/)
@@ -6,7 +6,7 @@ FlatLaf Client propieties:
 FlatLaf all the customization stuff
 [https://www.formdev.com/flatlaf/customizing/](https://www.formdev.com/flatlaf/customizing/)
 
-Videos de referencia:
+Tutoriales par uso de flatlaf:
 
 [Tutorial FlatLaf - Cómo personalizar la interfaz de usuario con propiedades (Parte 2)](https://www.youtube.com/watch?v=UQV4AlH3Qrw&t=401s&ab_channel=RaVen)
 
