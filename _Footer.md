@@ -8,7 +8,7 @@ FlatLaf all the customization stuff
 
 Documentacion de [CUP](https://www2.cs.tum.edu/projects/cup/)
 
-[Repositorio JFLEX](https://github.com/jflex-de/jflex)
+[repositorio de jflex](https://github.com/jflex-de/jflex)
 
 Tutoriales par uso de flatlaf:
 
