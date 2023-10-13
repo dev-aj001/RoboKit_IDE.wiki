@@ -10,6 +10,8 @@ Documentacion de [CUP](https://www2.cs.tum.edu/projects/cup/)
 
 [repositorio de jflex](https://github.com/jflex-de/jflex)
 
+[Ejemplos de jflex y cup sintactico](https://github.com/jflex-de/jflex/tree/master/jflex/examples)
+
 Tutoriales par uso de flatlaf:
 
 [Tutorial FlatLaf - Cómo personalizar la interfaz de usuario con propiedades (Parte 2)](https://www.youtube.com/watch?v=UQV4AlH3Qrw&t=401s&ab_channel=RaVen)
