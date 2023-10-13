@@ -8,6 +8,8 @@ FlatLaf all the customization stuff
 
 Documentacion de [CUP](https://www2.cs.tum.edu/projects/cup/)
 
+[Repositorio JFLEX](https://github.com/jflex-de/jflex)
+
 Tutoriales par uso de flatlaf:
 
 [Tutorial FlatLaf - Cómo personalizar la interfaz de usuario con propiedades (Parte 2)](https://www.youtube.com/watch?v=UQV4AlH3Qrw&t=401s&ab_channel=RaVen)
